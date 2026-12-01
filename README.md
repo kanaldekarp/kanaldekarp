@@ -16,6 +16,10 @@ A live production system, co-built with one other engineer, that runs daily oper
 A fully local text-to-song system. Transformer models generate music conditioned on emotion, tempo, style and instrumentation, a DiffSinger ONNX pipeline sings generated lyrics, and a FastAPI web app ties it together on a 4GB laptop GPU.
 `PyTorch` `Transformers` `ONNX` `FastAPI`
 
+**[Commitly: Study Commitment Tracker](https://github.com/kanaldekarp/commitly-case-study)**
+A study planning app built by a 6-person team over 8 Scrum sprints, where I was Scrum Master and a developer. 67 automated tests with 85%+ coverage, deployed to a university Linux VM.
+`FastAPI` `PostgreSQL` `JWT` `Pytest` `Scrum`
+
 **[Yellow Car Detection and Tracking](https://github.com/kanaldekarp/Yellow-car-detection)**
 Detects yellow cars in video with MobileNet SSD and HSV colour filtering, tracks each one with CSRT, and re-identifies cars after they are hidden using ORB descriptor matching.
 `OpenCV` `Python` `Computer Vision`
